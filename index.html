@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Taverna do Elfo Arcano — RPG Medieval</title>
+  <meta name="description" content="Taverna medieval de fantasia com magia, elfos e as melhores missões do reino." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=MedievalSharp&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="magic-particles" id="particles" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">🍺</span>
+        <span class="logo-text">A Taverna do Elfo Arcano</span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#taverna">A Taverna</a>
+        <a href="#racas">Raças &amp; Classes</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#missoes">Missões</a>
+        <a href="#taberneiro">Taberneiro</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="torch torch-left" aria-hidden="true">
+        <div class="flame"></div>
+        <div class="torch-handle"></div>
+      </div>
+      <div class="torch torch-right" aria-hidden="true">
+        <div class="flame"></div>
+        <div class="torch-handle"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-kicker">⚔ Bem-vindos, viajantes ⚔</p>
+        <h1 class="hero-title">A Taverna do<br />Elfo Arcano</h1>
+        <p class="hero-subtitle">
+          Embasbadas de hidromel, magia ancestral e as melhores missões do reino.
+          Sentem-se, heróis — a lenda começa à mesa de carvalho.
+        </p>
+        <div class="hero-actions">
+          <a href="#missoes" class="btn btn-gold">📜 Ver as Missões</a>
+          <a href="#cardapio" class="btn btn-outline">🍺 Ver o Cardápio</a>
+        </div>
+      </div>
+
+      <div class="hero-divider" aria-hidden="true">
+        <svg viewBox="0 0 600 40" width="600" height="40">
+          <path d="M0 20 H240 M360 20 H600" stroke="#c9a227" stroke-width="2" fill="none"/>
+          <path d="M280 20 L300 6 L320 20 L300 34 Z" fill="#c9a227"/>
+          <circle cx="300" cy="20" r="4" fill="#2a1a0f"/>
+          <circle cx="252" cy="20" r="3" fill="#c9a227"/>
+          <circle cx="348" cy="20" r="3" fill="#c9a227"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- A TAVERNA -->
+    <section id="taverna" class="section">
+      <h2 class="section-title"><span class="rune">ᛝ</span> A Taverna <span class="rune">ᛝ</span></h2>
+      <div class="tavern-grid">
+        <article class="card">
+          <div class="card-icon">🔥</div>
+          <h3>Lareira Eterna</h3>
+          <p>Nossa lareira arde há três séculos sem se apagar — dizem que um elfo a acendeu com feitiço de chama viva. O calor nunca falha, nem nas noites de inverno mais rigorosas.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">✨</div>
+          <h3>Brumas Arcanas</h3>
+          <p>Porões de vinho encantado flutuam sozinhos pelas mesas. Não se assustem: é só a magia de Eldrin mantendo as bebidas sempre geladas — e as conversas em segredo.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🎻</div>
+          <h3>Bards de Viagem</h3>
+          <p>Toda sexta-feira, bardas de todas as províncias se reúnem para cantar antigas baladas de dragões, elfos e heróis caídos. Cantores iniciantes são sempre bem-vindos.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🗺️</div>
+          <h3>Mural de Missões</h3>
+          <p>O mural central reúne as mais variadas missões do reino: do simples transporte de cargas à caça de dragões. Pagamentos em ouro, generosos e pontuais.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- RAÇAS & CLASSES -->
+    <section id="racas" class="section section-alt">
+      <h2 class="section-title"><span class="rune">ᚨ</span> Raças &amp; Classes <span class="rune">ᚨ</span></h2>
+      <p class="section-lead">Escolha seu caminho, aventureiro. Cada mesa desta taverna já recebeu lendas de todas as raças do reino.</p>
+      <div class="classes-grid">
+        <article class="class-card elf">
+          <div class="class-emblem">🏹</div>
+          <h3>Elfo Arcanista</h3>
+          <p class="class-tag">Destro · Inteligência</p>
+          <p>Nascidos sob a luz das estrelas, os elfos dominam a magia antiga. Flechas precisas e feitiços de gelo — a combinação favorita dos inimigos.</p>
+        </article>
+        <article class="class-card warrior">
+          <div class="class-emblem">⚔️</div>
+          <h3>Guerreiro Humano</h3>
+          <p class="class-tag">Força · Constitution</p>
+          <p>Ferrados nas planícies do reino, os guerreiros são a muralha entre o povo e o caos. Escudo alçado, lâmina em punho, medo nenhum.</p>
+        </article>
+        <article class="class-card mage">
+          <div class="class-emblem">🔮</div>
+          <h3>Mago Errante</h3>
+          <p class="class-tag">Inteligência · Sabedoria</p>
+          <p>Estivantes das torres de magia, os magos trazem pergaminhos e tempestades. Uma palavra sua e o ar mesmo se torna arma.</p>
+        </article>
+        <article class="class-card rogue">
+          <div class="class-emblem">🗡️</div>
+          <h3>Ladino das Sombras</h3>
+          <p class="class-tag">Destro · Furtividade</p>
+          <p>Surgem do nada e desaparecem antes do grito. Adagas velozes e bolsos leves — a guilda dos ladinos sempre tem uma mesa reservada aqui.</p>
+        </article>
+        <article class="class-card dwarf">
+          <div class="class-emblem">🪓</div>
+          <h3>Anão Ferreiro</h3>
+          <p class="class-tag">Força · Resilência</p>
+          <p>Forgem armas nas montanhas e bebem como ninguém. Machados éicos e barbas trançadas — jurados de sangue e de hidromel.</p>
+        </article>
+        <article class="class-card cleric">
+          <div class="class-emblem">🛡️</div>
+          <h3>Clérigo do Amanhecer</h3>
+          <p class="class-tag">Sabedoria · Carisma</p>
+          <p>Portadores da luz sagrada, curam feridas e afastam mortos-vivos. Onde há um clérigo, a esperança acende como vela em tempestade.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section id="cardapio" class="section">
+      <h2 class="section-title"><span class="rune">ᛒ</span> Cardápio da Taverna <span class="rune">ᛒ</span></h2>
+      <p class="section-lead">Preços em peças de ouro (po). O taberneiro recomenda sempre o ensopado da casa.</p>
+      <div class="menu-grid">
+        <div class="menu-column">
+          <h3 class="menu-heading">🍖 Pratos Robustos</h3>
+          <ul class="menu-list">
+            <li><span>Ensopado de Eldrin</span><em>3 po</em></li>
+            <li><span>Assado de javali com mel élfico</span><em>5 po</em></li>
+            <li><span>Pão de carvalho e queijo de cabra</span><em>2 po</em></li>
+            <li><span>Sopa runica "sorte do viajante"</span><em>4 po</em></li>
+            <li><span>Peixe do rio Sereno grelhado</span><em>4 po</em></li>
+          </ul>
+        </div>
+        <div class="menu-column">
+          <h3 class="menu-heading">🍺 Bebidas</h3>
+          <ul class="menu-list">
+            <li><span>Hidromel dourado (jarro)</span><em>2 po</em></li>
+            <li><span>Vinho tinto das vinhas do sul</span><em>3 po</em></li>
+            <li><span>Cerveja de cevada tostada</span><em>1 po</em></li>
+            <li><span>Chá de folhas de arvin (acalma magias)</span><em>2 po</em></li>
+            <li><span>"Chama Viva" — licor anão flamejante</span><em>5 po</em></li>
+          </ul>
+        </div>
+        <div class="menu-column">
+          <h3 class="menu-heading">✨ Itens Mágicos Raros</h3>
+          <ul class="menu-list">
+            <li><span>Poção de cura menor</span><em>8 po</em></li>
+            <li><span>Feitiço de iluminação (rolha élfica)</span><em>12 po</em></li>
+            <li><span>Amuleto de sorte do barda</span><em>25 po</em></li>
+            <li><span>Mapa estelar da constelação élfica</span><em>40 po</em></li>
+            <li><span>Pedra de teleporte rachada</span><em>60 po</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSÕES -->
+    <section id="missoes" class="section section-alt">
+      <h2 class="section-title"><span class="rune">ᛟ</span> Mural de Missões <span class="rune">ᛟ</span></h2>
+      <p class="section-lead">Pregue seu pergaminho no mural. O taberneiro cobra 10% de comissão — diz ele, com um piscar de olhos élfico.</p>
+      <div class="quests-grid">
+        <article class="quest">
+          <div class="quest-rank rank-b">Rank B</div>
+          <h3>Os Gritos na Floresta</h3>
+          <p>Aldeãos relatam voos estranhos à noite na Floresta das Sombras. Investiguem a origem — e não acendam fogueiras por perto.</p>
+          <div class="quest-footer"><span class="reward">💰 120 po</span><span class="sponsor">Anunciante: Guilda dos Ferreiros</span></div>
+        </article>
+        <article class="quest">
+          <div class="quest-rank rank-a">Rank A</div>
+          <h3>O Dragão de Cristal</h3>
+          <p>Um dragão de cristal desperta na Montanha Eterna e sua sombra adoece os plantios do vale. Exterminem — ou negociem, se forem muito astutos.</p>
+          <div class="quest-footer"><span class="reward">💰 850 po</span><span class="sponsor">Anunciante: Coroa do Reino</span></div>
+        </article>
+        <article class="quest">
+          <div class="quest-rank rank-c">Rank C</div>
+          <h3>Entrega ao Sorriso</h3>
+          <p>Levar um barril de hidromel da taverna até a Vila do Moinho, a dois dias a cavalo. Cuidem bem do barril — ele é encantado.</p>
+          <div class="quest-footer"><span class="reward">💰 25 po</span><span class="sponsor">Anunciante: Eldrin (a comissão já está incluída)</span></div>
+        </article>
+        <article class="quest">
+          <div class="quest-rank rank-b">Rank B</div>
+          <h3>As Runes Roubadas</h3>
+          <p>Três runas élficas sumiram do Templo de Prata. Rastream o ladrão — os elfos não gostam brincadeiras, e vocês talvez menos ainda.</p>
+          <div class="quest-footer"><span class="reward">💰 200 po</span><span class="sponsor">Anunciante: Círculo Élfico de Vindor</span></div>
+        </article>
+        <article class="quest">
+          <div class="quest-rank rank-d">Rank D</div>
+          <h3>Gatos do Porão</h3>
+          <p>O porão está infestado de ratos gigantes (e de um gato que finge não ser do bardo). Limpem o porão. Não façam perguntas sobre o gato.</p>
+          <div class="quest-footer"><span class="reward">💰 8 po</span><span class="sponsor">Anunciante: Eldrin</span></div>
+        </article>
+        <article class="quest">
+          <div class="quest-rank rank-a">Rank A</div>
+          <h3>O Ritual das Estrelas</h3>
+          <p>Protejam o obelisco élfico durante a noite das estrelas cadentes. Se o ritual falhar, metade do céu Willian desaba sobre a taverna. Pressão alta.</p>
+          <div class="quest-footer"><span class="reward">💰 900 po</span><span class="sponsor">Anunciante: Círculo Élfico de Vindor</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TABERNEIRO -->
+    <section id="taberneiro" class="section taverna-owner">
+      <div class="owner-card">
+        <div class="owner-avatar" aria-hidden="true">🧝</div>
+        <div class="owner-text">
+          <h2 class="section-title">Eldrin, o Taberneiro</h2>
+          <p class="owner-quote">"Já servirei hidromel a reis sem coroa, magos sem paciência e heróis sem moedas no bolso. A porta está aberta a todos — desde que paguem em ouro ou em boas histórias."</p>
+          <p class="owner-bio">
+            Eldrin Silverleaf é um elfo de mais de 400 invernos, antigo guarda da floresta e atual dono da taverna mais concorrida do reino.
+            Dizem que ele conhece cada caminho, cada segredo e cada runa perdida do mundo. Se um dia procurar uma missão que ninguém mais achou,
+            sirva uma bebida ao taberneiro — e ouça com atenção.
+          </p>
+          <div class="owner-stats">
+            <div><strong>412</strong><span>invernos de serviço</span></div>
+            <div><strong>1</strong><span>hidromel por minuto (média)</span></div>
+            <div><strong>∞</strong><span>histórias para contar</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-ornament" aria-hidden="true">❦ ❦ ❦</div>
+    <p>A Taverna do Elfo Arcano — onde toda lenda começa com uma bebida.</p>
+    <p class="footer-small">Feito à luz de velas por um bardo inspirado. © Ano 1024 do Terceiro Era.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
