@@ -258,15 +258,21 @@
         <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
 
         <form class="chat-form" id="chatForm">
-          <input
-            type="text"
-            id="chatInput"
-            class="chat-input"
-            placeholder="Diga sua palavra ao taberneiro..."
-            autocomplete="off"
-            maxlength="400"
-          />
-          <button type="submit" class="btn btn-gold chat-send" id="chatSend">🍺 Falar</button>
+          <div class="chat-input-wrap">
+            <input
+              type="text"
+              id="chatInput"
+              class="chat-input"
+              placeholder="Diga sua palavra ao taberneiro..."
+              autocomplete="off"
+              maxlength="400"
+            />
+            <button type="submit" class="chat-send" id="chatSend" aria-label="Enviar mensagem">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <path d="M3.4 20.6 L21 12 L3.4 3.4 L3.4 10.2 L15 12 L3.4 13.8 Z" fill="currentColor"/>
+              </svg>
+            </button>
+          </div>
         </form>
         <p class="chat-note">As respostas brotam da magia arcano deste recanto — se a poção demorar a engrossar, tente outra vez, viajante.</p>
       </div>
