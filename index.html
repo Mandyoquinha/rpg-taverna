@@ -25,6 +25,7 @@
         <a href="#cardapio">Cardápio</a>
         <a href="#missoes">Missões</a>
         <a href="#taberneiro">Taberneiro</a>
+        <a href="#conversar" class="nav-destaque">🧝 Conversar com Eldrin</a>
       </nav>
       <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">☰</button>
     </div>
@@ -239,6 +240,37 @@
         </div>
       </div>
     </section>
+    <!-- CONVERSAR COM ELDRIN -->
+    <section id="conversar" class="section">
+      <h2 class="section-title"><span class="rune">ᛖ</span> Fale com Eldrin <span class="rune">ᛖ</span></h2>
+      <p class="section-lead">O taberneiro atende ao balcão. Pergunte sobre missões, bebidas, elfos ou os segredos da taverna — ele responde como só um elfo de 412 invernos sabe responder.</p>
+
+      <div class="chat-box">
+        <div class="chat-header">
+          <div class="chat-avatar" aria-hidden="true">🧝</div>
+          <div class="chat-header-text">
+            <strong>Eldrin Silverleaf</strong>
+            <span>Taverneiro · Elfo do Círculo de Vindor</span>
+          </div>
+          <div class="chat-status" id="chatStatus">ao balcão</div>
+        </div>
+
+        <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+        <form class="chat-form" id="chatForm">
+          <input
+            type="text"
+            id="chatInput"
+            class="chat-input"
+            placeholder="Diga sua palavra ao taberneiro..."
+            autocomplete="off"
+            maxlength="400"
+          />
+          <button type="submit" class="btn btn-gold chat-send" id="chatSend">🍺 Falar</button>
+        </form>
+        <p class="chat-note">As respostas brotam da magia arcano deste recanto — se a poção demorar a engrossar, tente outra vez, viajante.</p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -248,5 +280,6 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/eldrin.js"></script>
 </body>
 </html>
